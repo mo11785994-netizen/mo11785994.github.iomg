@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روابط التواصل الاجتماعي</title>
+    <style>
+        /* التنسيق الأساسي للصفحة */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f4f9;
+            direction: rtl; /* لجعل النص يبدأ من اليمين لكون اللغة عربية */
+        }
+
+        /* تنسيق حاوية الروابط */
+        .links-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        /* تنسيق العنوان */
+        h1 {
+            color: #333;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* تنسيق الزر (الرابط) */
+        .social-button {
+            display: block;
+            text-decoration: none;
+            color: #ffffff;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* تأثير التحويم على الأزرار */
+        .social-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ألوان خاصة لكل منصة */
+        .youtube { background-color: #FF0000; } /* أحمر */
+        .tiktok { background-color: #000000; } /* أسود */
+        .instagram { background-color: #C13584; } /* بنفسجي وردي */
+
+    </style>
+</head>
+<body>
+
+    <div class="links-container">
+        <h1>🔍 اختر منصة للانتقال</h1>
+        
+        <a href="https://www.youtube.com/" target="_blank" class="social-button youtube">
+            يوتيوب (YouTube)
+        </a>
+        
+        <a href="https://www.tiktok.com/" target="_blank" class="social-button tiktok">
+            تيك توك (TikTok)
+        </a>
+        
+        <a href="https://www.instagram.com/" target="_blank" class="social-button instagram">
+            إنستغرام (Instagram)
+        </a>
+    </div>
+
+</body>
+</html>
